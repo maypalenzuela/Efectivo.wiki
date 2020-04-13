@@ -1,0 +1,1 @@
+[GestiónDinero Efectivo Prosegur](https://www.prosegur.es/prosegursmartcash/)
